@@ -13,5 +13,10 @@
 ## 技术栈
 编程语言：Java JDK 17
 数据结构：双向链表
+## 运行环境
+- JDK 17
+- 支持文件序列化读写
 
 ## 项目结构
+## 参与贡献
+请参考 [CONTRIBUTING.md](./CONTRIBUTING.md)
